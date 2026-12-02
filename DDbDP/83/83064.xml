@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -26,6 +26,7 @@
       <profileDesc>
          <langUsage>
             <language ident="en">English</language>
+            <language ident="cop">Coptic</language>
             <language ident="grc">Greek</language>
          </langUsage>
       </profileDesc>
@@ -34,9 +35,34 @@
       </revisionDesc>
    </teiHeader>
    <text>
-      <body><head><ref n="102175" target="https://papyri.info/editions/o.crum/173"><title>O.Crum 173</title><date>1902</date></ref>; <ref n="1343076"><title>BSAC 14 (1950-1957), p. 165-226 no. 57 [173]</title><date>1950-1957 [1958]</date></ref></head><div xml:lang="grc" type="edition" xml:space="preserve">
-              <note xml:lang="en">This text has not been added to papyri.info yet.</note>
-              <ab/>
-            </div></body>
+      <body>
+         <head>
+            <ref n="102175" target="https://papyri.info/editions/o.crum/173">
+               <title>O.Crum 173</title>
+               <date>1902</date>
+            </ref>; <ref n="1343076">
+               <title>BSAC 14 (1950-1957), p. 165-226 no. 57 [173]</title>
+               <date>1950-1957 [1958]</date>
+            </ref>
+         </head>
+         <div xml:lang="cop" type="edition" xml:space="preserve">
+          <div n="r" type="textpart" xml:id="_r"><head>r</head><ab>
+<lb n="1"/>ⲁⲛⲟⲕ ⲅⲉⲱⲣⲅ<supplied reason="lost">ⲓⲟⲥ</supplied>
+<lb n="2"/>ⲡϣⲏⲣⲉ ⲙⲡⲁⲣⲁ<gap reason="illegible" extent="unknown" unit="character"/> ⲧⲉ<gap reason="illegible" extent="unknown" unit="character"/>
+<lb n="3"/>ⲁⲛ<choice><reg xml:lang="grc">παρακαλεῖν</reg><orig>ⲡⲁⲣⲁⲕⲁⲗⲉⲓ</orig></choice> <app type="editorial"><lem resp="PN S. Cook (photograph)">ⲙⲙⲟⲕ <add place="above">ⲛⲧⲟⲕ ⲙⲁⲧⲑ<gap reason="illegible" extent="unknown" unit="character"/></add> ⲁⲕϣⲧⲱⲣ<supplied reason="lost">ⲉ</supplied></lem><rdg>ⲙⲙⲟⲕ ⲛⲧⲟⲕ ⲙⲁⲧⲑ<gap reason="illegible" extent="unknown" unit="character"/> ⲁⲕϣⲧⲱⲣ<supplied reason="lost">ⲉ</supplied></rdg></app>
+<lb n="4"/>ⲛⲟⲩ<choice><reg xml:lang="grc">ὁλοκόττινος</reg><orig>ϩⲟⲗⲟⲕⲟⲧⲥⲉ</orig></choice> ⲉⲧⲟⲟⲧϥ<gap reason="illegible" extent="unknown" unit="character"/>
+<lb n="5"/><choice><reg xml:lang="grc">χρεωστεῖν</reg><orig>ⲭⲣⲉⲱⲥⲧⲉⲓ</orig></choice> ⲉⲧⲣⲉⲛⲧⲁⲁϥ ⲛ<gap reason="illegible" extent="unknown" unit="character"/>
+<lb n="6"/>ⲁⲙⲁ ⲙⲡϩⲱⲃ ⲙⲛⲉϩ<gap reason="illegible" extent="unknown" unit="character"/>
+<lb n="7"/><gap reason="illegible" extent="unknown" unit="character"/>ⲱϩⲉ<gap reason="illegible" extent="unknown" unit="character"/>
+</ab></div>
+<div n="v" type="textpart"><ab>
+<lb n="8"/><choice><reg xml:lang="grc">ἑτοῖμος</reg><orig>ϩⲉⲧⲟⲓⲙⲟⲥ</orig></choice> ⲛⲧⲁϯ ⲟⲩ
+<lb n="9" break="no"/>ⲉϩⲏ ⲛⲁⲕ ⲁϫⲛ ⲗⲁⲁⲩ ⲛ
+<lb n="10" break="no"/><choice><reg xml:lang="grc">ἀντιλογία</reg><orig>ⲁⲛⲧⲓⲗⲟⲅⲓⲁ</orig></choice>
+<lb n="11"/>ⲁⲛⲟⲕ ⲓⲉⲣⲏⲙⲓⲁⲥ ⲡ<expan>ⲗⲁϣ<ex>ⲁⲛⲉ</ex></expan> <foreign xml:lang="grc">μαρτυ
+<lb n="12" break="no"/>ρώ</foreign>ⲓⲱⲁⲛⲛⲏⲥ ⲙⲡⲉⲃⲱ <foreign xml:lang="grc">μαρτυρώ</foreign>
+<lb n="13"/>ⲯⲙⲱ ⲛⲓⲱⲥⲏⲫ <foreign xml:lang="grc">μαρτυρώ</foreign>
+</ab></div></div>
+      </body>
    </text>
 </TEI>
