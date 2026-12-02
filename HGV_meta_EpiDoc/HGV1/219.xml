@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv219">
    <teiHeader>
       <fileDesc>
@@ -37,7 +37,13 @@
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/2849 https://www.trismegistos.org/place/1628 https://www.trismegistos.org/place/16228">Pathyris</placeName>
+                                   n="1"
+                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/1628">
+                           Pathyris</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   n="2"
+                                   ref="https://www.trismegistos.org/place/2849">Pathyrites</placeName>
                      </p>
                   </provenance>
                </history>
@@ -45,8 +51,8 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8 <ref>
+            http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -62,7 +68,8 @@
          <textClass>
             <keywords scheme="hgv">
                <term>Vertrag</term>
-               <term>Kauf (Land)</term>
+               <term>Kauf</term>
+               <term>Land</term>
             </keywords>
          </textClass>
       </profileDesc>
@@ -75,7 +82,8 @@
    <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Rückseite: Demotisch. Zur Datierung vgl. PP IX 7689 und Maehler - Strocka, Das ptolemäische Ägypten, S. 209.</p>
+            <p>Rückseite: Demotisch. Zur Datierung vgl. PP IX 7689 und Maehler - Strocka, Das
+               ptolemäische Ägypten, S. 209.</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
@@ -90,24 +98,30 @@
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">VIII</biblScope>
-                  <biblScope type="pages">13</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
          <div type="bibliography" subtype="illustrations">
             <p>keine</p>
          </div>
          <div type="figure">
             <p>
                <figure>
-                  <graphic url="http://www.rzuser.uni-heidelberg.de/~gv0/Papyri/VBP_II/004/VBP_II_4.html"/>
+                  <graphic url="https://digi.ub.uni-heidelberg.de/diglit/p_g_1302"/>
+               </figure>
+               <figure>
+                  <graphic url="https://papy.zaw.uni-heidelberg.de/gv0/Papyri/VBP_II/004/VBP_II_4.html"/>
                </figure>
             </p>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/219"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VIII</biblScope>
+                  <biblScope type="pages">13</biblScope>
+               </bibl>
+            </listBibl>
          </div>
       </body>
    </text>

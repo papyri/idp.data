@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv22963">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Eingabe des Aurel. Hermodorus</title>
+            <title>Demande de versement d'une pension d'athlète</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">22963</idno>
             <idno type="TM">22963</idno>
             <idno type="ddb-perseus-style">0240;5;74</idno>
-            <idno type="ddb-filename">stud.pal.5.74</idno>
-            <idno type="ddb-hybrid">stud.pal;5;74</idno>
+            <idno type="ddb-filename">cpr.35.60</idno>
+            <idno type="ddb-hybrid">cpr;35;60</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Vienna</settlement>
                   </placeName>
+                  <collection>Nationalbibliothek</collection>
+                  <idno type="invNo">G 12516</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,20 +33,22 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Hermopolis</origPlace>
-                     <origDate xml:id="dateAlternativeX"
-                               notBefore="0267-02-25"
-                               notAfter="0267-03-26"
-                               cert="low">25. Febr. - 26. März 267 (?)</origDate>
-                     <origDate xml:id="dateAlternativeY"
-                               notBefore="0268-02-26"
-                               notAfter="0268-03-26"
-                               cert="low">26. Febr. - 26. März 268 (?)</origDate>
+                     <origPlace>Hermopolis (Hermopolites, Ägypten)</origPlace>
+                     <origDate when="0267-02-28">
+                28. Febr. 267 (Jahr unsicher)
+                <certainty locus="value" match="../year-from-date(@when)"/>
+                     </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    ref="https://pleiades.stoa.org/places/727122 https://www.trismegistos.org/place/816">Hermopolis</placeName>
+                        <placeName n="2"
+                                   type="ancient"
+                                   subtype="nome"
+                                   ref="www.trismegistos.org/place/2720">Hermopolites</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -52,8 +56,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -73,6 +78,19 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2025-12-12T10:28:11-05:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Finalized - Metadata finalised. As in the CPR XXXV volume, the regnal year is indicated as uncertain (13, 14 or 15, cf. p. 56), I kept the indication year uncertain. The reference to ZPE was kept as it was not integrated in the CPR XXXV edition.</change>
+         <change when="2025-12-12T06:26:30-05:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Vote - HGVAccept - The new date is correct. Tyche 37 was published in 2024 but is dated 2022, so maybe better to use the latter year. As CPR 35 was published in 2020, the previous commentaries are indeed outdated. Should they be removed, as proposed, or kept?</change>
+         <change when="2024-09-23T15:09:56-04:00"
+                 who="http://papyri.info/editor/users/GAJC%20v%20Loon">Submit - Changed the date, according to Korr. Tyche 1106 (Tyche 37 [2024], S.212). Replaced the Commentary line (was: "Zur Datierung vgl. APF 41, 1995, S. 81. Vgl. ZPE 129, 2000, S. 97-107.")&#xD;
+</change>
+         <change when="2023-01-15T09:24:33-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2023-01-15T07:57:17-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Looks good</change>
+         <change when="2022-12-02T08:38:31-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Submit - Anpassung der Metadaten an CPR 35 60: Die in der Edition angegebene Datierung ließ sich nicht eintragen!</change>
          <change who="HGV" when="1997-07-23">Record created</change>
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
@@ -81,20 +99,21 @@
    <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Zur Datierung vgl. APF 41, 1995, S. 81. Alternativdatierung: 26. Febr. - 26. März 268. Vgl. ZPE 129, 2000, S. 97-107.</p>
+            <p>Zur Datierung vgl. Tyche 37, 2022, S. 212, Korr. Tyche 1106. Vgl. ZPE 129, 2000, S. 97-107.</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">SPP</title>
-                  <biblScope type="volume">5</biblScope>
-                  <biblScope type="numbers">74</biblScope>
+                  <title level="s" type="abbreviated">CPR</title>
+                  <biblScope n="1" type="volume">35</biblScope>
+                  <biblScope n="2" type="numbers">60</biblScope>
                </bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="illustrations">
             <p>
-               <bibl type="illustration">Spiel am Nil, S. 73, Kat.-Nr. 100</bibl>
+               <bibl type="illustration" n="1">Pl. 53</bibl>
+               <bibl type="illustration" n="2">Spiel am Nil, S. 73, Kat.-Nr. 100</bibl>
             </p>
          </div>
          <div type="figure">
@@ -103,6 +122,27 @@
                   <graphic url="http://data.onb.ac.at/rec/RZ00007850"/>
                </figure>
             </p>
+         </div>
+         <div type="bibliography" subtype="otherPublications">
+            <listBibl>
+               <bibl type="publication" subtype="other">SPP 5 74</bibl>
+            </listBibl>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/22963"/>
+               </bibl>
+               <bibl type="BL" n="1">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">414</biblScope>
+               </bibl>
+               <bibl type="BL" n="2">
+                  <biblScope type="volume">V</biblScope>
+                  <biblScope type="pages">142</biblScope>
+               </bibl>
+            </listBibl>
          </div>
       </body>
    </text>

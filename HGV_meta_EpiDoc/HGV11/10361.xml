@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv10361">
   <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Receipt for Wheat</title>
+            <title>P.Cair. Isis. 32 revisited</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">10361</idno>
             <idno type="TM">10361</idno>
             <idno type="ddb-perseus-style">0088;;32</idno>
-            <idno type="ddb-filename">p.cair.isid.32</idno>
-            <idno type="ddb-hybrid">p.cair.isid;;32</idno>
+            <idno type="ddb-filename">zpe.172.173</idno>
+            <idno type="ddb-hybrid">zpe;172;173</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Cairo</settlement>
                   </placeName>
+                  <collection>Egyptian Museum</collection>
+                  <idno type="invNo">JdE 57415</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,10 +33,10 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Ptolemais Nea (Arsinoites, Ägypten)</origPlace>
+                     <origPlace>Schreibort: Ptolemais Nea (Arsinoites, Ägypten); Fundort: Karanis</origPlace>
                      <origDate notBefore="0279-08-30" notAfter="0279-09-28">30. Aug. - 28. Sept. 279</origDate>
                   </origin>
-                  <provenance type="located">
+                  <provenance n="1" type="composed">
                      <p>
                         <placeName n="1"
                                    type="ancient"
@@ -43,7 +45,18 @@
                                    type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
+                     </p>
+                  </provenance>
+                  <provenance n="2" type="found">
+                     <p xml:id="geoBAF1I8">
+                        <placeName n="1"
+                                   type="ancient"
+                                   ref="www.trismegistos.org/place/1008 https://pleiades.stoa.org/places/736932">Karanis</placeName>
+                        <placeName n="2"
+                                   type="ancient"
+                                   ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
+                        <placeName n="3" type="ancient">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -82,6 +95,12 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2022-10-06T06:56:08-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2022-10-06T06:17:02-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Looks good.</change>
+         <change when="2022-10-06T06:07:27-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Submit - Anpassung der Metadaten an ZPE 172, 2010, S. 173.</change>
          <change when="2016-04-29T12:29:55-04:00"
                  who="http://papyri.info/users/james.cowey">Finalized - Fine</change>
          <change when="2016-04-29T12:19:44-04:00"
@@ -95,9 +114,6 @@
   </teiHeader>
   <text>
       <body>
-         <div type="commentary" subtype="general">
-            <p>Neuedition: ZPE 172, 2010, S. 173f.</p>
-         </div>
          <div type="commentary" subtype="mentionedDates">
             <head>Erwähnte Daten</head>
             <note type="original">Z. 8: 278 - 279</note>
@@ -112,8 +128,10 @@
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">P.Cair. Isid.</title>
-                  <biblScope type="numbers">32</biblScope>
+                  <title level="s" type="abbreviated">ZPE</title>
+                  <biblScope n="1" type="volume">172</biblScope>
+                  <biblScope n="2" type="fascicle">(2010)</biblScope>
+                  <biblScope n="3" type="pages">S. 173</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -127,9 +145,9 @@
                </figure>
             </p>
          </div>
-         <div type="bibliography" subtype="citations">
+         <div type="bibliography" subtype="otherPublications">
             <listBibl>
-               <bibl/>
+               <bibl type="publication" subtype="other">P.Cair. Isid. 32</bibl>
             </listBibl>
          </div>
       </body>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv22908">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Quittungshomologie über die Rückzahlung eines Darlehens</title>
@@ -17,8 +17,10 @@
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Oslo</settlement>
                   </placeName>
+                  <collection>University Library</collection>
+                  <idno type="invNo">P. 1447</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,14 +33,22 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Oxyrhynchos</origPlace>
-                     <origDate notBefore="0020-06-30">
-                        <offset type="after" n="1">nach</offset> 30. Juni 20</origDate>
+                     <origPlace>Oxyrhynchos (Oxyrhynchites, Ägypten)</origPlace>
+                     <origDate notBefore="0029-06-30">
+                        <offset n="1" type="after">nach</offset>
+                30. Juni 29
+              </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/736982 https://www.trismegistos.org/place/2722 https://www.trismegistos.org/place/1524">Oxyrhynchos</placeName>
+                        <placeName n="1"
+                                   type="ancient"
+                                   ref="http://www.trismegistos.org/place/1524 https://pleiades.stoa.org/places/736983">Oxyrhynchos</placeName>
+                        <placeName n="2"
+                                   type="ancient"
+                                   subtype="nome"
+                                   ref="http://www.trismegistos.org/place/2722 https://pleiades.stoa.org/places/736982">Oxyrhynchites</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -46,8 +56,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -62,39 +73,47 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Quittung</term>
-               <term>Geld</term>
-               <term>Darlehen</term>
-               <term>Rückzahlung</term>
+               <term n="1">Quittung</term>
+               <term n="2">Geld</term>
+               <term n="3">Darlehen</term>
+               <term n="4">Rückzahlung</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2023-11-22T08:14:46-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Finalized - Ready.</change>
+         <change when="2023-11-22T08:11:12-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Vote - HGVAccept - Looks good.</change>
+         <change when="2015-10-21T05:01:34-04:00"
+                 who="http://papyri.info/editor/users/Jens%20Mangerud">Submit - date: after 29 CE according to edition (l.8: refer to 15th year of Tiberius, cf. also SB 9827a). 20 must be a typo in HGV, which spread here and to Trismegistos. Should be corrected in all places.</change>
+         <change when="2015-10-21T05:00:38-04:00"
+                 who="http://papyri.info/editor/users/Jens%20Mangerud">Commit - after 29 CE according to edition (l.8: refer to 15th year of Tiberius, cf. also SB 9827a). 20 must be a typo in HGV, which spread here and to trismegistos. Should be corrected in all places.</change>
          <change who="HGV" when="1992-03-05">Record created</change>
          <change who="HGV" when="2011-04-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
                   <title level="s" type="abbreviated">SB</title>
-                  <biblScope type="volume">8</biblScope>
-                  <biblScope type="numbers">9827</biblScope>
-                  <biblScope type="generic">b</biblScope>
+                  <biblScope n="1" type="volume">8</biblScope>
+                  <biblScope n="2" type="numbers">9827</biblScope>
+                  <biblScope n="3" type="generic">b</biblScope>
                </bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="corrections">
             <head>BL-Einträge nach BL-Konkordanz</head>
             <listBibl>
-               <bibl type="BL">
+               <bibl type="BL" n="1">
                   <biblScope type="volume">VIII</biblScope>
                   <biblScope type="pages">355</biblScope>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="2">
                   <biblScope type="volume">IX</biblScope>
                   <biblScope type="pages">265</biblScope>
                </bibl>
@@ -111,5 +130,5 @@
             </p>
          </div>
       </body>
-   </text>
+  </text>
 </TEI>

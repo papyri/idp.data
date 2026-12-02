@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv662">
    <teiHeader>
       <fileDesc>
@@ -36,7 +36,13 @@
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/2849 https://www.trismegistos.org/place/1628 https://www.trismegistos.org/place/16228">Pathyris</placeName>
+                                   n="1"
+                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/1628">
+                           Pathyris</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   n="2"
+                                   ref="https://www.trismegistos.org/place/2849">Pathyrites</placeName>
                      </p>
                   </provenance>
                </history>
@@ -44,8 +50,8 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8 <ref>
+            http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -60,7 +66,9 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Vertrag (Darlehen, Getreide)</term>
+               <term>Vertrag</term>
+               <term>Darlehen</term>
+               <term>Getreide</term>
                <term>Fragment</term>
             </keywords>
          </textClass>
@@ -91,6 +99,22 @@
             <head>Andere Publikation</head>
             <listBibl>
                <bibl type="publication" subtype="other">SPP IV S. 55 - 56, II</bibl>
+            </listBibl>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/662"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">XII</biblScope>
+                  <biblScope type="pages">267</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">Konk. II</biblScope>
+                  <biblScope type="pages">200</biblScope>
+               </bibl>
             </listBibl>
          </div>
       </body>

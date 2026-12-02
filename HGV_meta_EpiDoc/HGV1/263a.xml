@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv263a">
    <teiHeader>
       <fileDesc>
@@ -33,15 +33,23 @@
                   <origin>
                      <origPlace>Pathyris (?)</origPlace>
                      <origDate xml:id="dateAlternativeX" when="-0169-06-12">
-                        <certainty locus="value" match="../year-from-date(@when)"/>12. Juni 169 v.Chr. (Jahr unsicher)</origDate>
+                        <certainty locus="value" match="../year-from-date(@when)"/>12. Juni 169
+                        v.Chr. (Jahr unsicher)</origDate>
                      <origDate xml:id="dateAlternativeY" when="-0193-06-18">
-                        <certainty locus="value" match="../year-from-date(@when)"/>18. Juni 193 v.Chr. (Jahr unsicher)</origDate>
+                        <certainty locus="value" match="../year-from-date(@when)"/>18. Juni 193
+                        v.Chr. (Jahr unsicher)</origDate>
                   </origin>
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
                                    cert="low"
-                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/2849 https://www.trismegistos.org/place/1628 https://www.trismegistos.org/place/16228">Pathyris</placeName>
+                                   n="1"
+                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/1628">
+                           Pathyris</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   n="2"
+                                   ref="https://www.trismegistos.org/place/2849">Pathyrites</placeName>
                      </p>
                   </provenance>
                </history>
@@ -49,8 +57,8 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8 <ref>
+            http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -80,7 +88,8 @@
    <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Zur Datierung vgl. BL III, S. 70 und JEA 47, 1961, S. 108. Alternativdatierung: 19. Juni 193 v. Chr.</p>
+            <p>Zur Datierung vgl. BL III, S. 70 und JEA 47, 1961, S. 108. Alternativdatierung: 19.
+               Juni 193 v. Chr.</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
@@ -89,15 +98,6 @@
                   <biblScope type="volume">1</biblScope>
                   <biblScope type="numbers">39</biblScope>
                   <biblScope type="side">R</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">XII</biblScope>
-                  <biblScope type="pages">80</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -115,7 +115,30 @@
                <figure>
                   <graphic url="http://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Papyrus_635"/>
                </figure>
+               <figure>
+                  <graphic url="https://access.bl.uk/item/viewer/ark:/81055/vdc_100147469222.0x000001"/>
+               </figure>
             </p>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/263a"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">182</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">III</biblScope>
+                  <biblScope type="pages">70</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">XII</biblScope>
+                  <biblScope type="pages">80</biblScope>
+               </bibl>
+            </listBibl>
          </div>
       </body>
    </text>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv11735">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>keiner</title>
@@ -10,8 +10,8 @@
             <idno type="filename">11735</idno>
             <idno type="TM">11735</idno>
             <idno type="ddb-perseus-style">0154;2;354</idno>
-            <idno type="ddb-filename">p.lond.2.354</idno>
-            <idno type="ddb-hybrid">p.lond;2;354</idno>
+            <idno type="ddb-filename">chiron.47.297</idno>
+            <idno type="ddb-hybrid">chiron;47;297</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
@@ -45,7 +45,7 @@
                                    type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -78,6 +78,12 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2023-09-14T05:23:11-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Finalized - Ready.</change>
+         <change when="2023-09-14T05:19:52-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Vote - HGVAccept - Looks good.</change>
+         <change when="2023-09-14T05:16:17-04:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Submit - Added link to new BL website</change>
          <change when="2022-03-23T11:49:46-04:00"
                  who="http://papyri.info/editor/users/Mike%20Sampson">Finalized - This is good to go.</change>
          <change when="2022-03-23T08:12:08-04:00"
@@ -96,8 +102,8 @@
          <change who="HGV" when="2011-04-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-  </teiHeader>
-  <text>
+   </teiHeader>
+   <text>
       <body>
          <div type="commentary" subtype="general">
             <p>Andere Redaktion der Eingabe CPR XV 15. Zur Datierung vgl. ebenda. Gehört zum Satabus - Archiv. Zu Z. 24 vgl. Arzt-Grabner, 2. Korinther (2014), S. 238, Anm. 262.</p>
@@ -105,19 +111,10 @@
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">P.Lond.</title>
-                  <biblScope n="1" type="volume">2</biblScope>
-                  <biblScope n="2" type="numbers">354</biblScope>
-                  <biblScope n="3" type="pages">(S. 163)</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">IX</biblScope>
-                  <biblScope type="pages">130</biblScope>
+                  <title level="s" type="abbreviated">Chiron</title>
+                  <biblScope n="1" type="volume">47</biblScope>
+                  <biblScope n="2" type="fascicle">(2017)</biblScope>
+                  <biblScope n="3" type="pages">S. 297</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -134,13 +131,46 @@
                <bibl type="illustration" n="9">AnalPap 18-20, 2006-2008, S. 265 (Ausschnitt)</bibl>
             </p>
          </div>
+         <div type="bibliography" subtype="otherPublications">
+            <head>Andere Publikation</head>
+            <listBibl>
+               <bibl type="publication" subtype="other">P.Lond. 2 354</bibl>
+            </listBibl>
+         </div>
          <div type="figure">
             <p>
-               <figure>
+               <figure n="1">
                   <graphic url="http://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Papyrus_354"/>
+               </figure>
+               <figure n="2">
+                  <graphic url="https://access.bl.uk/item/viewer/ark:/81055/vdc_100143126974.0x000001"/>
                </figure>
             </p>
          </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/11735"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">256</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">257</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">IX</biblScope>
+                  <biblScope type="pages">130</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">Konk. I</biblScope>
+                  <biblScope type="pages">104</biblScope>
+               </bibl>
+            </listBibl>
+         </div>
       </body>
-  </text>
+   </text>
 </TEI>

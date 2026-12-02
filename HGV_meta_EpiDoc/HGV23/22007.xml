@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv22007">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Letters to Flavius Strategius and his Wife</title>
@@ -33,12 +33,18 @@
                   <origin>
                      <origPlace>Oxyrhynchos</origPlace>
                      <origDate notBefore="0577-05" notAfter="0583-12">
-                        <precision match="../@notBefore" degree="0.5"/>ca. Mai 577 - Dez. 583</origDate>
+                ca. Mai 577 - Dez. 583
+                <precision match="../@notBefore" degree="0.5"/>
+                     </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/736982 https://www.trismegistos.org/place/2722 https://www.trismegistos.org/place/1524">Oxyrhynchos</placeName>
+                                   ref="https://pleiades.stoa.org/places/736983 https://www.trismegistos.org/place/1524">Oxyrhynchos</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   ref="https://pleiades.stoa.org/places/736982 https://www.trismegistos.org/place/2722">Oxyrhynchites</placeName>
+                        <placeName type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -46,8 +52,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -62,22 +69,28 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Brief</term>
-               <term>2 Fassungen (geschäftlich)</term>
-               <term>N.N. an Flavius Strategios</term>
-               <term>Eröffnung</term>
-               <term>Erbschaft</term>
-               <term>Teilung</term>
+               <term n="1">Brief</term>
+               <term n="2">2 Fassungen (geschäftlich)</term>
+               <term n="3">N.N. an Flavius Strategios</term>
+               <term n="4">Eröffnung</term>
+               <term n="5">Erbschaft</term>
+               <term n="6">Teilung</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2022-10-07T10:22:15-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2022-10-07T09:56:34-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Fine</change>
+         <change when="2022-10-07T09:16:43-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Submit - Added new image link</change>
          <change who="HGV" when="1994-01-03">Record created</change>
          <change who="HGV" when="2011-04-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
          <div type="commentary" subtype="general">
             <p>Zur Datierung vgl. BL XI, S. 152. Gehört zum Apion - Archiv.</p>
@@ -86,16 +99,33 @@
             <listBibl>
                <bibl type="publication" subtype="principal">
                   <title level="s" type="abbreviated">P.Oxy.</title>
-                  <biblScope type="volume">16</biblScope>
-                  <biblScope type="numbers">1829</biblScope>
+                  <biblScope n="1" type="volume">16</biblScope>
+                  <biblScope n="2" type="numbers">1829</biblScope>
                </bibl>
             </listBibl>
+         </div>
+         <div type="bibliography" subtype="illustrations">
+            <p>keine</p>
+         </div>
+         <div type="figure">
+            <p>
+               <figure n="2">
+                  <graphic url="https://doi.org/10.25446/oxford.21133156.v1"/>
+               </figure>
+               <figure>
+                  <graphic url="https://doi.org/10.25446/oxford.21133156"/>
+               </figure>
+            </p>
          </div>
          <div type="bibliography" subtype="corrections">
             <head>BL-Einträge nach BL-Konkordanz</head>
             <listBibl>
                <bibl type="BL-online">
-                  <ptr target="https://aquila.zaw.uni-heidelberg.de/bl/hgv/22007"/>
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/22007"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">II 2</biblScope>
+                  <biblScope type="pages">102</biblScope>
                </bibl>
                <bibl type="BL">
                   <biblScope type="volume">VIII</biblScope>
@@ -119,16 +149,6 @@
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="illustrations">
-            <p>keine</p>
-         </div>
-         <div type="figure">
-            <p>
-               <figure>
-                  <graphic url="http://163.1.169.40/cgi-bin/library?a=q&amp;r=1&amp;hs=1&amp;e=p-000-00---0POxy--00-0-0--0prompt-10---4------0-1l--1-en-50---20-about---00031-001-1-0utfZz-8-00&amp;h=ded&amp;t=1&amp;q=1829"/>
-               </figure>
-            </p>
-         </div>
       </body>
-   </text>
+  </text>
 </TEI>

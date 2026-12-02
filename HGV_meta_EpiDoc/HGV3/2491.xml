@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv2491">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Letter from Zenon to Kleon</title>
@@ -55,6 +55,10 @@
                      <p xml:id="geoIFHEC4">
                         <placeName type="ancient"
                                    ref="https://www.trismegistos.org/place/720 https://pleiades.stoa.org/places/736943">Gurob</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
+                        <placeName type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -79,7 +83,7 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term n="1">Brief (Geschäfts-)</term>
+               <term n="1">Brief (geschäftlich)</term>
                <term n="2">Zenon an Kleon</term>
                <term n="3">Bewässerung</term>
             </keywords>
@@ -97,8 +101,8 @@ Line 4 is indented, please use correct markup.</change>
          <change who="HGV" when="2011-04-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-  </teiHeader>
-  <text>
+   </teiHeader>
+   <text>
       <body>
          <div type="commentary" subtype="general">
             <p>Alternativdatierung: 13. Okt. 255 v.Chr. Datierung nach dem makedonischen Regierungsjahr. Zur Datierung vgl. AncSoc 35, 2005, S. 119-128.</p>
@@ -134,18 +138,6 @@ Line 4 is indented, please use correct markup.</change>
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL-online">
-                  <ptr target="https://aquila.zaw.uni-heidelberg.de/bl/hgv/2491"/>
-               </bibl>
-               <bibl type="BL">
-                  <biblScope type="volume">XIII</biblScope>
-                  <biblScope type="pages">133</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
          <div type="bibliography" subtype="illustrations">
             <p>
                <bibl type="illustration">AncSoc 35, 2005, S. 126</bibl>
@@ -177,8 +169,35 @@ Line 4 is indented, please use correct markup.</change>
                <figure>
                   <graphic url="http://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Papyrus_539"/>
                </figure>
+               <figure>
+                  <graphic url="https://access.bl.uk/item/viewer/ark:/81055/vdc_100147468977.0x000001"/>
+               </figure>
             </p>
          </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/2491"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">354</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">II 2</biblScope>
+                  <biblScope type="pages">108</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">XIII</biblScope>
+                  <biblScope type="pages">133</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">Konk. I</biblScope>
+                  <biblScope type="pages">162</biblScope>
+               </bibl>
+            </listBibl>
+         </div>
       </body>
-  </text>
+   </text>
 </TEI>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv273">
    <teiHeader>
       <fileDesc>
@@ -38,7 +38,13 @@
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/2849 https://www.trismegistos.org/place/1628 https://www.trismegistos.org/place/16228">Pathyris</placeName>
+                                   n="1"
+                                   ref="https://pleiades.stoa.org/places/786084 https://www.trismegistos.org/place/1628">
+                           Pathyris</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   n="2"
+                                   ref="https://www.trismegistos.org/place/2849">Pathyrites</placeName>
                      </p>
                   </provenance>
                </history>
@@ -46,8 +52,8 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8 <ref>
+            http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -88,15 +94,6 @@
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">XI</biblScope>
-                  <biblScope type="pages">86</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
          <div type="bibliography" subtype="illustrations">
             <p>keine</p>
          </div>
@@ -104,7 +101,7 @@
             <head>Andere Publikationen</head>
             <listBibl>
                <bibl type="publication" subtype="other">P.Lond. III 666 descr.</bibl>
-               <bibl type="publication" subtype="other">W.Chr. 169</bibl>
+               <bibl type="publication" subtype="other">Chrest.Wilck. 169</bibl>
             </listBibl>
          </div>
          <div type="figure">
@@ -112,7 +109,30 @@
                <figure>
                   <graphic url="http://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Papyrus_666"/>
                </figure>
+               <figure>
+                  <graphic url="https://access.bl.uk/item/viewer/ark:/81055/vdc_100143129349.0x000001"/>
+               </figure>
             </p>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/273"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">187</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VI</biblScope>
+                  <biblScope type="pages">46</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">XI</biblScope>
+                  <biblScope type="pages">86</biblScope>
+               </bibl>
+            </listBibl>
          </div>
       </body>
    </text>

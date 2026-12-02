@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv44788">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Fragmentary Letter</title>
+            <title>P.Dura 62 (P.CtYBR inv. DP 33)</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">44788</idno>
             <idno type="TM">44788</idno>
             <idno type="ddb-perseus-style">0280;1;108</idno>
-            <idno type="ddb-filename">rom.mil.rec.1.108</idno>
-            <idno type="ddb-hybrid">rom.mil.rec;1;108</idno>
+            <idno type="ddb-filename">zpe.207.210</idno>
+            <idno type="ddb-hybrid">zpe;207;210</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>New Haven</settlement>
                   </placeName>
+                  <collection>Yale University, Beinecke Library</collection>
+                  <idno type="invNo">D.P. 33</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,22 +33,42 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Dura - Europos</origPlace>
-                     <origDate notBefore="0216" notAfter="0220">
-                        <precision match="../@notBefore" degree="0.5"/>ca. 216 - 220</origDate>
+                     <origPlace>Dura - Europos (Syrien)</origPlace>
+                     <origDate n="1"
+                               xml:id="dateAlternativeX"
+                               notBefore="0216"
+                               notAfter="0220">
+                ca. 216 - 220
+                <precision match="../@notBefore" degree="0.5"/>
+                     </origDate>
+                     <origDate n="2"
+                               xml:id="dateAlternativeY"
+                               notBefore="0238"
+                               notAfter="0242"
+                               cert="low">238 - 242 (?)</origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient">Dura - Europos</placeName>
+                        <placeName n="1"
+                                   type="ancient"
+                                   ref="www.trismegistos.org/place/604 https://pleiades.stoa.org/places/893990">Dura - Europos</placeName>
+                        <placeName n="2" type="ancient" subtype="region">Syrien</placeName>
                      </p>
                   </provenance>
                </history>
             </msDesc>
+            <listBibl>
+               <bibl type="SB">
+                  <ptr target="https://papyri.info/biblio/96598"/>
+                  <biblScope type="pp">210</biblScope>
+               </bibl>
+            </listBibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -61,28 +83,33 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Fragment</term>
-               <term>Brief</term>
-               <term>unbestimmbar</term>
+               <term n="1">Fragment</term>
+               <term n="2">Brief</term>
+               <term n="3">unbestimmbar</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2024-03-01T09:23:44-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Finalized - Ready.</change>
+         <change when="2024-03-01T09:14:53-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Vote - HGVAccept - OK. Add second date (ZPE 207, 2018, S. 217).</change>
+         <change when="2024-03-01T07:03:32-05:00"
+                 who="http://papyri.info/editor/users/Julius%20Weinlein">Submit - Eingabe P.Dura 62, ZPE 207 (2018), 210ff</change>
          <change who="HGV" when="1999-11-17">Record created</change>
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
-         <div type="commentary" subtype="general">
-            <p>Lateinisch. Descr.</p>
-         </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">P.Dura</title>
-                  <biblScope type="numbers">62</biblScope>
+                  <title level="s" type="abbreviated">ZPE</title>
+                  <biblScope n="1" type="volume">207</biblScope>
+                  <biblScope n="2" type="fascicle">(2018)</biblScope>
+                  <biblScope n="3" type="pages">S. 210</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -101,9 +128,10 @@
          <div type="bibliography" subtype="otherPublications">
             <head>Andere Publikationen</head>
             <listBibl>
-               <bibl type="publication" subtype="other">ChLA VI 317 (Descr.)</bibl>
-               <bibl type="publication" subtype="other">Rom.Mil.Rec. 108 (Descr.)</bibl>
-               <bibl type="publication" subtype="other">CEL I 193</bibl>
+               <bibl type="publication" subtype="other" n="1">ChLA VI 317 descr.</bibl>
+               <bibl type="publication" subtype="other" n="2">Rom.Mil.Rec. 108 descr.</bibl>
+               <bibl type="publication" subtype="other" n="3">CEL I 193</bibl>
+               <bibl type="publication" subtype="other" n="4">P.Dura 62 descr.</bibl>
             </listBibl>
          </div>
          <div type="figure">
@@ -114,5 +142,5 @@
             </p>
          </div>
       </body>
-   </text>
+  </text>
 </TEI>

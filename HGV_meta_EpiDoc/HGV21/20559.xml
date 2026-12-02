@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv20559">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Taxation Account</title>
@@ -42,7 +42,11 @@
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/736982 https://www.trismegistos.org/place/2722 https://www.trismegistos.org/place/1524">Oxyrhynchos</placeName>
+                                   ref="https://pleiades.stoa.org/places/736983 https://www.trismegistos.org/place/1524">Oxyrhynchos</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   ref="https://pleiades.stoa.org/places/736982 https://www.trismegistos.org/place/2722">Oxyrhynchites</placeName>
+                        <placeName type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -69,8 +73,9 @@
             <keywords scheme="hgv">
                <term n="1">Abrechnung</term>
                <term n="2">Steuern</term>
-               <term n="3">Kopien von Quittungen</term>
-               <term n="4">Anzug aus einer Epikrisis</term>
+               <term n="3">Kopien</term>
+               <term n="4">Quittungen</term>
+               <term n="5">Anzug aus einer Epikrisis</term>
             </keywords>
          </textClass>
       </profileDesc>
@@ -88,8 +93,8 @@
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-  </teiHeader>
-  <text>
+   </teiHeader>
+   <text>
       <body>
          <div type="commentary" subtype="general">
             <p>Gehört zum Tryphon - Archiv. Gehört zu SB X 10220 (= P.Oxy. II 314 descr.). Vgl. P.Oxy. LXXVIII 5172,2 Anm. und 3 Anm.</p>
@@ -123,15 +128,6 @@
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">X</biblScope>
-                  <biblScope type="pages">138</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
          <div type="bibliography" subtype="illustrations">
             <p>keine</p>
          </div>
@@ -147,8 +143,39 @@
                <figure>
                   <graphic url="http://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Papyrus_798"/>
                </figure>
+               <figure>
+                  <graphic url="https://access.bl.uk/item/viewer/ark:/81055/vdc_100147463415.0x000001"/>
+               </figure>
             </p>
          </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/20559"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">320</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">IV</biblScope>
+                  <biblScope type="pages">58</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VI</biblScope>
+                  <biblScope type="pages">96</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VII</biblScope>
+                  <biblScope type="pages">129</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">X</biblScope>
+                  <biblScope type="pages">138</biblScope>
+               </bibl>
+            </listBibl>
+         </div>
       </body>
-  </text>
+   </text>
 </TEI>

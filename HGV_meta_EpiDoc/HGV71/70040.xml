@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv70040">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Dibattito processuale?</title>
+            <title>keiner</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">70040</idno>
             <idno type="TM">70040</idno>
             <idno type="ddb-perseus-style">0279;43;1250</idno>
-            <idno type="ddb-filename">chla.43.1250</idno>
-            <idno type="ddb-hybrid">chla;43;1250</idno>
+            <idno type="ddb-filename">zpe.227.177</idno>
+            <idno type="ddb-hybrid">zpe;227;177</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Vienna</settlement>
                   </placeName>
+                  <collection>Nationalbibliothek</collection>
+                  <idno type="invNo">L 10</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -32,15 +34,26 @@
                <history>
                   <origin>
                      <origPlace>unbekannt</origPlace>
-                     <origDate when="0396" cert="low">396 (?)</origDate>
+                     <origDate notBefore="0451" notAfter="0500">
+                2. Hälfte (?) V
+                <precision n="1" match="../@notBefore" degree="0.1"/>
+                        <precision n="2" match="../@notAfter" degree="0.3"/>
+                     </origDate>
                   </origin>
                </history>
             </msDesc>
+            <listBibl>
+               <bibl type="SB">
+                  <ptr target="https://papyri.info/biblio/96737"/>
+                  <biblScope type="pp">177</biblScope>
+               </bibl>
+            </listBibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -55,36 +68,32 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Protokoll? (Gericht)</term>
+               <term>unbestimmbar</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2024-02-19T03:57:40-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Finalized - Ready.</change>
+         <change when="2024-02-19T03:53:36-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Vote - HGVAccept - Die Datierung muss angepasst werden (2. Hälfte (?) V). Der Reiter "General" muss vollständig überarbeitet werden. Die Sammlung muss ergänzt werden.</change>
+         <change when="2024-02-12T04:58:31-05:00"
+                 who="http://papyri.info/editor/users/Julius%20Weinlein">Submit - Eingabe revidierter Text&#xD;
+ZPE 227 (2023) 177f</change>
          <change who="HGV" when="1999-03-01">Record created</change>
          <change who="HGV" when="2011-02-06">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
-         <div type="commentary" subtype="general">
-            <p>Lateinisch - griechisch.</p>
-         </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">ChLA</title>
-                  <biblScope type="volume">43</biblScope>
-                  <biblScope type="numbers">1250</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">XI</biblScope>
-                  <biblScope type="pages">58</biblScope>
+                  <title level="s" type="abbreviated">ZPE</title>
+                  <biblScope n="1" type="volume">227</biblScope>
+                  <biblScope n="2" type="fascicle">(2023)</biblScope>
+                  <biblScope n="3" type="pages">S. 177</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -100,6 +109,23 @@
                </figure>
             </p>
          </div>
+         <div type="bibliography" subtype="otherPublications">
+            <listBibl>
+               <bibl type="publication" subtype="other">ChLA 43 1250</bibl>
+            </listBibl>
+         </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/70040"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">XI</biblScope>
+                  <biblScope type="pages">58</biblScope>
+               </bibl>
+            </listBibl>
+         </div>
       </body>
-   </text>
+  </text>
 </TEI>

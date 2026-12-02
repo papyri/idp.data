@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv41030">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>keiner</title>
@@ -32,15 +32,23 @@
                <history>
                   <origin>
                      <origPlace>Arsinoiton Polis</origPlace>
-                     <origDate xml:id="dateAlternativeX" when="0648-11-03">
-                        <certainty locus="value" match="../year-from-date(@when)"/>3. Nov. 648 (Jahr unsicher)</origDate>
-                     <origDate xml:id="dateAlternativeY" when="0663-11-03">
-                        <certainty locus="value" match="../year-from-date(@when)"/>3. Nov. 663 (Jahr unsicher)</origDate>
+                     <origDate n="1" xml:id="dateAlternativeX" when="0648-11-03">
+                3. Nov. 648 (Jahr unsicher)
+                <certainty locus="value" match="../year-from-date(@when)"/>
+                     </origDate>
+                     <origDate n="2" xml:id="dateAlternativeY" when="0663-11-03">
+                3. Nov. 663 (Jahr unsicher)
+                <certainty locus="value" match="../year-from-date(@when)"/>
+                     </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
                         <placeName type="ancient"
-                                   ref="https://pleiades.stoa.org/places/736948 https://www.trismegistos.org/place/327 https://www.trismegistos.org/place/1343">Arsinoiton Polis</placeName>
+                                   ref="https://pleiades.stoa.org/places/736948 https://www.trismegistos.org/place/327">Arsinoiton Polis</placeName>
+                        <placeName type="ancient"
+                                   subtype="nome"
+                                   ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
+                        <placeName type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -48,8 +56,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -69,31 +78,28 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2024-03-27T09:26:04-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Finalized - Ready.</change>
+         <change when="2024-03-27T09:25:26-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Vote - HGVAccept - Looks good.</change>
+         <change when="2024-03-26T08:02:44-04:00"
+                 who="http://papyri.info/editor/users/paulpeters">Submit - Standardisierung des Verweises in Z. 6 auf AnalPap 30, 2018, S. 211 (AnPap → AnalPap) sowie Eingabe eines entsprechenden Verweises in den Metadaten unter "Bemerkungen".</change>
          <change who="HGV" when="1995-11-21">Record created</change>
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Alternativdatierung: 3. Nov. 663. Zur Datierung vgl. BL VIII, S. 33 und CPR XXIV, S. 199 mit Anm. 14.</p>
+            <p>Alternativdatierung: 3. Nov. 663. Zur Datierung vgl. BL VIII, S. 33 und CPR XXIV, S. 199 mit Anm. 14. Zu Z. 6 vgl. AnalPap 30, 2018, S. 211.</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
                   <title level="s" type="abbreviated">BGU</title>
-                  <biblScope type="volume">3</biblScope>
-                  <biblScope type="numbers">737</biblScope>
-               </bibl>
-            </listBibl>
-         </div>
-         <div type="bibliography" subtype="corrections">
-            <head>BL-Einträge nach BL-Konkordanz</head>
-            <listBibl>
-               <bibl type="BL">
-                  <biblScope type="volume">VIII</biblScope>
-                  <biblScope type="pages">33</biblScope>
+                  <biblScope n="1" type="volume">3</biblScope>
+                  <biblScope n="2" type="numbers">737</biblScope>
                </bibl>
             </listBibl>
          </div>
@@ -107,6 +113,22 @@
                </figure>
             </p>
          </div>
+         <div type="bibliography" subtype="corrections">
+            <head>BL-Einträge nach BL-Konkordanz</head>
+            <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/41030"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">440</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VIII</biblScope>
+                  <biblScope type="pages">33</biblScope>
+               </bibl>
+            </listBibl>
+         </div>
       </body>
-   </text>
+  </text>
 </TEI>

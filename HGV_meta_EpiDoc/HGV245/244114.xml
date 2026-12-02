@@ -1,22 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv244114">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Brief wegen Requisitionen</title>
+            <title>Ioannakis a Senouthios anystes. Contro la requisizione di lana per i gonachia</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">244114</idno>
             <idno type="TM">244114</idno>
-            <idno type="ddb-perseus-style">;28;17005</idno>
             <idno type="ddb-filename">sb.28.17005</idno>
             <idno type="ddb-hybrid">sb;28;17005</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
-                  <idno type="invNo">P.Vindob. Inv. Nr. G 1620</idno>
+                  <placeName>
+                     <settlement>Vienna</settlement>
+                  </placeName>
+                  <collection>Nationalbibliothek</collection>
+                  <idno type="invNo">G 1620</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -29,15 +32,19 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Hermopolites</origPlace>
-                     <origDate notBefore="0601" notAfter="0700" precision="low">VII</origDate>
+                     <origPlace>Hermopolites, Ägypten</origPlace>
+                     <origDate notBefore="0643" notAfter="0644">
+                ca. 643 - 644
+                <precision match="../@notBefore" degree="0.5"/>
+                     </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/2720">Hermopolites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="2" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -45,8 +52,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                  <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -61,35 +69,46 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Brief (amtlich)</term>
-               <term>Ioannakios an Senuthios</term>
-               <term>betrifft Wolle für gonachia</term>
+               <term n="1">Brief (amtlich)</term>
+               <term n="2">Ioannakios an Senuthios</term>
+               <term n="3">Wolle für gonachia</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2023-05-31T06:56:45-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2023-05-31T06:32:01-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Fine</change>
+         <change when="2023-05-22T14:35:51-04:00"
+                 who="http://papyri.info/editor/users/theilemann.conrad">Submit - new text from CPR 36 234-235.&#xD;
+I am unsure how about the position of the superscripted stauroi</change>
          <change who="HGV" when="2016-06-09">Record last modified</change>
          <change when="2016-06-15" who="IDP">Crosswalked to EpiDoc XML</change>
+         <change who="HGV" when="2023-05-04">Xwalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
-         <div type="commentary" subtype="general">
-            <p>Gehört zum Senuthios - Archiv.</p>
-         </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">SB</title>
-                  <biblScope type="volume">28</biblScope>
-                  <biblScope type="numbers">17005</biblScope>
+                  <title level="s" type="abbreviated">CPR</title>
+                  <biblScope n="1" type="volume">36</biblScope>
+                  <biblScope n="2" type="numbers">40</biblScope>
                </bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="illustrations">
             <p>
-               <bibl type="illustration">JJP 32, 2002, nach S. 62 (Tavola II)</bibl>
+               <bibl type="illustration">Tav. 27, 28</bibl>
             </p>
+         </div>
+         <div type="bibliography" subtype="otherPublications">
+            <head>Andere Publikation</head>
+            <listBibl>
+               <bibl type="publication" subtype="other">SB 28 17005</bibl>
+            </listBibl>
          </div>
          <div type="figure">
             <p>
@@ -99,5 +118,5 @@
             </p>
          </div>
       </body>
-   </text>
+  </text>
 </TEI>

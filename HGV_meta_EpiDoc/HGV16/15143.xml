@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv15143">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Sumptus annonae in metropoli</title>
+            <title>Provisioning the metropolis: a reedition of SPP 22 94</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">15143</idno>
             <idno type="TM">15143</idno>
             <idno type="ddb-perseus-style">0240;22;94</idno>
-            <idno type="ddb-filename">stud.pal.22.94</idno>
-            <idno type="ddb-hybrid">stud.pal;22;94</idno>
+            <idno type="ddb-filename">pylon.2.12</idno>
+            <idno type="ddb-hybrid">pylon;2;12</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
@@ -31,18 +31,22 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Sebennytos (Arsinoites)</origPlace>
+                     <origPlace>Sebennytos (Arsinoites, Ägypten)</origPlace>
                      <origDate notBefore="0111-04-25">
-                        <offset type="after" n="1">nach</offset> 25. Apr. 111</origDate>
+                        <offset n="1" type="after">nach</offset>
+                25. Apr. 111
+              </origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    ref="https://pleiades.stoa.org/places/741595 https://www.trismegistos.org/place/2103">Sebennytos</placeName>
-                        <placeName type="ancient"
+                        <placeName n="2"
+                                   type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -50,8 +54,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -66,18 +71,24 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Bericht</term>
-               <term>Versorgung der Metropole</term>
+               <term n="1">Bericht</term>
+               <term n="2">Versorgung der Metropole</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2022-12-22T06:46:32-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2022-12-22T06:00:58-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Fine</change>
+         <change when="2022-12-22T05:50:35-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Submit - Updated to Pylon 2 edition</change>
          <change who="HGV" when="1994-03-14">Record created</change>
          <change who="HGV" when="2010-05-15">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
          <div type="commentary" subtype="general">
             <p>Zu Z. 3-4 vgl. JJP 33, 2003, S. 36. Vgl. Harrauer, Paläographie, Textband, S. 292f., Nr. 107.</p>
@@ -96,34 +107,46 @@
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">SPP</title>
-                  <biblScope type="volume">22</biblScope>
-                  <biblScope type="numbers">94</biblScope>
+                  <title level="s" type="abbreviated">Pylon</title>
+                  <biblScope n="1" type="volume">2</biblScope>
+                  <biblScope n="2" type="fascicle">(2022)</biblScope>
+                  <biblScope n="3" type="generic">Art. 12</biblScope>
                </bibl>
+            </listBibl>
+         </div>
+         <div type="bibliography" subtype="illustrations">
+            <p>
+               <bibl type="illustration" n="1">S. 32 (Z. 1 - 3)</bibl>
+               <bibl type="illustration" n="2">Harrauer, Paläographie, Tafelband, Abb. 93</bibl>
+            </p>
+         </div>
+         <div type="figure">
+            <p>
+               <figure n="1">
+                  <graphic url="http://data.onb.ac.at/rec/RZ00007933"/>
+               </figure>
+               <figure n="2">
+                  <graphic url="https://journals.ub.uni-heidelberg.de/index.php/pylon/article/view/92978/87727#fig1"/>
+               </figure>
+            </p>
+         </div>
+         <div type="bibliography" subtype="otherPublications">
+            <listBibl>
+               <bibl type="publication" subtype="other">SPP 22 94</bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="corrections">
             <head>BL-Einträge nach BL-Konkordanz</head>
             <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/15143"/>
+               </bibl>
                <bibl type="BL">
                   <biblScope type="volume">XII</biblScope>
                   <biblScope type="pages">279</biblScope>
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="illustrations">
-            <p>
-               <bibl type="illustration">S. 32 (Z. 1 - 3)</bibl>
-               <bibl type="illustration">Harrauer, Paläographie, Tafelband, Abb. 93</bibl>
-            </p>
-         </div>
-         <div type="figure">
-            <p>
-               <figure>
-                  <graphic url="http://data.onb.ac.at/rec/RZ00007933"/>
-               </figure>
-            </p>
-        </div>
       </body>
-   </text>
+  </text>
 </TEI>

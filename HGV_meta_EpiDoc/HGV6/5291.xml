@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv5291">
-   <teiHeader>
+  <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Receipt for an Indemnity</title>
@@ -31,17 +31,19 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Euhemeria (Arsinoites)</origPlace>
+                     <origPlace>Euhemeria (Arsinoites, Ägypten)</origPlace>
                      <origDate notBefore="-0032" notAfter="-0031">32 - 31 v.Chr.</origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    ref="https://pleiades.stoa.org/places/736909 https://www.trismegistos.org/place/675">Euhemeria</placeName>
-                        <placeName type="ancient"
+                        <placeName n="2"
+                                   type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/332 https://pleiades.stoa.org/places/736893">Arsinoites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -49,8 +51,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -65,50 +68,88 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Quittung</term>
-               <term>Schuld (privat)</term>
+               <term n="1">Quittung</term>
+               <term n="2">Schuld (privat)</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2023-10-09T06:28:16-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2023-10-09T05:45:43-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Fine</change>
+         <change when="2023-10-09T04:42:39-04:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Submit - Corrected small mistakes I forgot to update in older submission: removed wrong header from DDBDP, and added Korr.Tyche number in HGV Bemerkungen. </change>
+         <change when="2023-10-06T16:02:11-04:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2023-10-06T13:37:33-04:00"
+                 who="http://papyri.info/editor/users/Mike%20Sampson">Vote - HGVAccept - The link is correct. Update the Bemerkungen for line 9 to indicate that this is Korr.Tyche 349</change>
+         <change when="2023-10-03T11:41:14-04:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Submit - Added link to digital image. Added Korr.Tyche Nr. 349. Corrected BL VII correction: a stigma was missing in the encoding. Cleopatra VII was using a double regnal year counting at the end of her reign. In the final line. the editio princeps read κ[ and not β[ as was in the DDBDP. It must be either the same 21st year, or at latest the following 22nd</change>
          <change who="HGV" when="1994-11-18">Record created</change>
          <change who="HGV" when="2010-01-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-   </teiHeader>
-   <text>
+  </teiHeader>
+  <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Zur Datierung vgl. BL VII, S. 172. Zu Z. 9 vgl. Tyche 15, 2000, S. 195.</p>
+            <p>Zur Datierung vgl. BL VII, S. 172. Zu Z. 9 vgl. Tyche 15, 2000, S. 195 (= Korr.Tyche 349).</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
                   <title level="s" type="abbreviated">P.Ryl.</title>
-                  <biblScope type="volume">2</biblScope>
-                  <biblScope type="numbers">73</biblScope>
+                  <biblScope n="1" type="volume">2</biblScope>
+                  <biblScope n="2" type="numbers">73</biblScope>
                </bibl>
             </listBibl>
+         </div>
+         <div type="bibliography" subtype="illustrations">
+            <p>
+               <bibl type="illustration" n="1">Plate 3</bibl>
+               <bibl type="illustration" n="2">Schubart, Griechische Paläographie, S. 46 (Z. 1 - 11)</bibl>
+               <bibl type="illustration" n="3">Montevecchi, Papirologia, Tav. 29</bibl>
+               <bibl type="illustration" n="4">Seider, Paläographie I, Tafel 14, 20, vor S. 59</bibl>
+               <bibl type="illustration" n="5">Cavallo, Scrittura, S. 55 [32]</bibl>
+               <bibl type="illustration" n="6">Bagnall, Oxford Handbook of Papyrology, S. 111, Figure 5.7</bibl>
+            </p>
+         </div>
+         <div type="figure">
+            <p>
+               <figure>
+                  <graphic url="https://luna.manchester.ac.uk/luna/servlet/s/94i1k3"/>
+               </figure>
+            </p>
          </div>
          <div type="bibliography" subtype="corrections">
             <head>BL-Einträge nach BL-Konkordanz</head>
             <listBibl>
+               <bibl type="BL-online">
+                  <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/5291"/>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">I</biblScope>
+                  <biblScope type="pages">388</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VI</biblScope>
+                  <biblScope type="pages">122</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">VII</biblScope>
+                  <biblScope type="pages">172</biblScope>
+               </bibl>
+               <bibl type="BL">
+                  <biblScope type="volume">IX</biblScope>
+                  <biblScope type="pages">227</biblScope>
+               </bibl>
                <bibl type="BL">
                   <biblScope type="volume">XII</biblScope>
                   <biblScope type="pages">168</biblScope>
                </bibl>
             </listBibl>
          </div>
-         <div type="bibliography" subtype="illustrations">
-            <p>
-               <bibl type="illustration">Plate 3</bibl>
-               <bibl type="illustration">Schubart, Griechische Paläographie, S. 46 (Z. 1 - 11)</bibl>
-               <bibl type="illustration">Montevecchi, Papirologia, Tav. 29</bibl>
-               <bibl type="illustration">Seider, Paläographie I, Tafel 14, 20, vor S. 59</bibl>
-               <bibl type="illustration">Cavallo, Scrittura, S. 55 [32]</bibl>
-               <bibl type="illustration">Bagnall, Oxford Handbook of Papyrology, S. 111, Figure 5.7</bibl>
-            </p>
-         </div>
       </body>
-   </text>
+  </text>
 </TEI>

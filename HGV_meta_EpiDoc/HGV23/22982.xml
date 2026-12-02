@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv22982">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Eingabe</title>
+            <title>Fin d'une demande de payement (par un épimélète ?)</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">22982</idno>
             <idno type="TM">22982</idno>
             <idno type="ddb-perseus-style">0240;5;89</idno>
-            <idno type="ddb-filename">stud.pal.5.89</idno>
-            <idno type="ddb-hybrid">stud.pal;5;89</idno>
+            <idno type="ddb-filename">cpr.35.81</idno>
+            <idno type="ddb-hybrid">cpr;35;81</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Vienna</settlement>
                   </placeName>
+                  <collection>Nationalbibliothek</collection>
+                  <idno type="invNo">G 12533 + 12531</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,20 +33,26 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Hermopolis</origPlace>
-                     <origDate xml:id="dateAlternativeX"
-                               notBefore="0266-11-27"
-                               notAfter="0266-12-26">
-                        <certainty locus="value" match="../year-from-date(@notBefore)"/>27. Nov. - 26. Dez. 266 (Jahr unsicher)</origDate>
-                     <origDate xml:id="dateAlternativeY"
-                               notBefore="0267-11-28"
-                               notAfter="0267-12-27">
-                        <certainty locus="value" match="../year-from-date(@notBefore)"/>28. Nov. - 27. Dez. 267 (Jahr unsicher)</origDate>
+                     <origPlace>Hermopolis (Hermopolites, Ägypten)</origPlace>
+                     <origDate n="1"
+                               xml:id="dateAlternativeX"
+                               notBefore="0266-11-28"
+                               notAfter="0266-12-27">28. Nov. - 27. Dez. 266</origDate>
+                     <origDate n="2"
+                               xml:id="dateAlternativeY"
+                               notBefore="0267-11-27"
+                               notAfter="0267-12-26">27. Nov. - 26. Dez. 267</origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    ref="https://pleiades.stoa.org/places/727122 https://www.trismegistos.org/place/816">Hermopolis</placeName>
+                        <placeName n="2"
+                                   type="ancient"
+                                   subtype="nome"
+                                   ref="www.trismegistos.org/place/2720">Hermopolites</placeName>
+                        <placeName n="3" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
@@ -52,8 +60,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -68,11 +77,23 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Eingabe</term>
+               <term>Zahlung</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-01-14T10:43:35-05:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Finalized - Finalized</change>
+         <change when="2025-12-12T06:22:23-05:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Vote - HGVAccept - Yes. Tyche 37 is actually dated 2022 (even though it was published in 2024), so better 2022. Maybe add some uncertainty (original Korr.Tyche: "Auf  Grund  der  Handschrift  ist  die  Zusam-mengehörigkeit aber keineswegs sicher.").</change>
+         <change when="2024-09-23T15:43:19-04:00"
+                 who="http://papyri.info/editor/users/GAJC%20v%20Loon">Submit - Inserted general comment (HGV), vgl. Korr. Tyche 1109 (Tyche 37 [2024], S. 212)</change>
+         <change when="2022-12-06T09:50:46-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
+         <change when="2022-12-06T07:09:24-05:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Looks good. Check images and change idnos to cpr;35;81 before finalization.</change>
+         <change when="2022-12-06T06:02:54-05:00"
+                 who="http://papyri.info/editor/users/paulpeters">Submit - Anpassung der Metadaten und des Textes an sowie Eingabe einer Übersetzung nach CPR 35 81. Der Text SPP 5 91 kann jetzt gelöscht werden.</change>
          <change who="HGV" when="1997-07-23">Record created</change>
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
@@ -81,26 +102,38 @@
    <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Zur Datierung vgl. Bowman, Town Councils, S. 165 und Süß . Alternativdatierung: 28. Nov. - 27. Dez. 267.</p>
+            <p>Zur Datierung vgl. Bowman, Town Councils, S. 165 und Süß . Fragmente gehören möglicherweise nicht zueinander vgl. Tyche 37, 2022, S. 212, Korr. Tyche 1109.</p>
          </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">SPP</title>
-                  <biblScope type="volume">5</biblScope>
-                  <biblScope type="numbers">89</biblScope>
+                  <title level="s" type="abbreviated">CPR</title>
+                  <biblScope n="1" type="volume">35</biblScope>
+                  <biblScope n="2" type="numbers">81</biblScope>
                </bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="illustrations">
-            <p>keine</p>
+            <p>
+          keine
+          <bibl type="illustration">Pl. 63</bibl>
+            </p>
          </div>
          <div type="figure">
             <p>
-               <figure>
-                  <graphic url="http://data.onb.ac.at/rec/RZ00008260"/>
+               <figure n="1">
+                  <graphic url="http://data.onb.ac.at/rec/RZ00008355"/>
+               </figure>
+               <figure n="2">
+                  <graphic url="http://data.onb.ac.at/rec/RZ00008354"/>
                </figure>
             </p>
+         </div>
+         <div type="bibliography" subtype="otherPublications">
+            <listBibl>
+               <bibl type="publication" subtype="other" n="1">SPP 5 89</bibl>
+               <bibl type="publication" subtype="other" n="2">SPP 5 91</bibl>
+            </listBibl>
          </div>
       </body>
    </text>
