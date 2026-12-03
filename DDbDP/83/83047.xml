@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -26,6 +26,7 @@
       <profileDesc>
          <langUsage>
             <language ident="en">English</language>
+            <language ident="cop">Coptic</language>
             <language ident="grc">Greek</language>
          </langUsage>
       </profileDesc>
@@ -34,9 +35,27 @@
       </revisionDesc>
    </teiHeader>
    <text>
-      <body><head><ref n="102158" target="https://papyri.info/editions/o.crum/156"><title>O.Crum 156</title><date>1902</date></ref></head><div xml:lang="grc" type="edition" xml:space="preserve">
-              <note xml:lang="en">This text has not been added to papyri.info yet.</note>
-              <ab/>
-            </div></body>
+      <body>
+         <head>
+            <ref n="102158" target="https://papyri.info/editions/o.crum/156">
+               <title>O.Crum 156</title>
+               <date>1902</date>
+            </ref>
+         </head>
+         <div type="commentary" subtype="frontmatter" xml:space="preserve"><p>Where diacritical signs or supralinear strokes above letters are present on the original, these were not recorded in Crum's edition. Since Crum in his later editions did indicate these marks, we have chosen to add them tacitly where access to an image has made this possible.
+Note that the presentation of the edition of O.Crum here represents a synthesis of Crum's original handwritten edition with his own corrections that he later supplied in the notes to his translations.</p></div>
+         <div xml:lang="cop" type="edition" xml:space="preserve">
+              <ab>
+<lb n="1"/><g type="stauros"/> ⲁⲛⲟⲕ ⲓⲁⲕⲱⲃ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2"/>ⲡϣⲏⲣⲉ <hi rend="supraline">ⲙ</hi>ⲫⲟⲓⲃ<supplied reason="lost">ⲁⲙⲙⲟⲛ</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/>ⲡⲣ<hi rend="supraline">ⲙ</hi>ⲟⲩⲁ<hi rend="diaeresis">ⲓ</hi> <hi rend="supraline">ⲛ</hi>ⲧⲁϫⲉⲙⲏ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="4"/>ⲡϣⲛ <hi rend="diaeresis">ⲓ</hi>ⲱϩⲁⲛⲛⲏⲥ <gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="5" break="no"/><choice><reg xml:lang="grc">χρεωστεῖν</reg><orig>ⲭⲣⲉⲱⲥⲧⲉ<hi rend="diaeresis">ⲓ</hi></orig></choice> ⲛⲁⲕ ϩ<gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/>ⲧⲉ <hi rend="supraline">ⲛ</hi><num value="20">ϫⲟⲩⲱⲧⲉ</num> ⲛ<app type="alternative"><lem><unclear>ⲇⲓ</unclear><gap reason="lost" extent="unknown" unit="character"/></lem><rdg><choice><reg xml:lang="grc">διπλᾶ</reg><orig><unclear>ⲇⲓ</unclear><supplied reason="lost">ⲡⲗⲁ</supplied></orig></choice> <gap reason="lost" extent="unknown" unit="character"/></rdg></app>
+<lb n="7"/>ⲛⲁⲕ ϩ<hi rend="supraline">ⲙ</hi> ⲡϫⲱⲗⲉ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/><gap reason="illegible" extent="unknown" unit="character"/> <gap reason="lost" extent="unknown" unit="character"/>
+</ab>
+            </div>
+      </body>
    </text>
 </TEI>
