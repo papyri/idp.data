@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -26,17 +26,49 @@
       <profileDesc>
          <langUsage>
             <language ident="en">English</language>
+            <language ident="cop">Coptic</language>
             <language ident="grc">Greek</language>
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-08T08:53:32+00:00"
+                 who="http://papyri.info/editor/users/thomaslaver">Finalized - Ready. Implemented new document division</change>
+         <change when="2026-12-03T14:05:34+00:00"
+                 who="http://papyri.info/editor/users/L.%20Vanderheyden">Vote - AcceptText - See Krueger's comments + lin5=&gt; ⲁⲓϥⲓ.1[.?] (delete space); lin8=&gt; ϯ ϩⲁⲡ (add space between verb and its nominal object). The rest of the text is good to me!</change>
+         <change when="2026-12-03T10:23:11+00:00"
+                 who="http://papyri.info/editor/users/Frederic%20Krueger">Vote - AcceptText - lin12: ⲟⲩⲛ ==&gt; &lt;:οὖν=grc|reg|ⲟⲩⲛ:&gt; (add loanword reg)</change>
+         <change when="2026-10-15T12:45:17+00:00"
+                 who="http://papyri.info/editor/users/thomaslaver">Submit - New text</change>
          <change when="2026-07-14T13:30:11.099252-04:00" who="http://papyri.info/about">Generated from HGV source.</change>
       </revisionDesc>
    </teiHeader>
    <text>
-      <body><head><ref n="102155" target="https://papyri.info/editions/o.crum/153"><title>O.Crum 153</title><date>1902</date></ref></head><div xml:lang="grc" type="edition" xml:space="preserve">
-              <note xml:lang="en">This text has not been added to papyri.info yet.</note>
-              <ab/>
-            </div></body>
+      <body>
+         <head>
+            <ref n="102155" target="https://papyri.info/editions/o.crum/153">
+               <title>O.Crum 153</title>
+               <date>1902</date>
+            </ref>
+         </head>
+         <div xml:lang="cop" type="edition" xml:space="preserve">
+<div n="r" type="textpart" xml:id="_r"><head>r</head><ab>
+<lb n="1"/><g type="stauros"/> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2" break="no"/>ⲏⲙ ⲡϣⲏⲣ<supplied reason="lost">ⲉ</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3" break="no"/>ⲗⲟⲥ ⲉⲓⲥϩⲁⲓ ⲙⲡⲁ<supplied reason="lost">ⲡ</supplied>
+<lb n="4" break="no"/>ⲁⲥ ϫⲉ <choice><reg xml:lang="grc">ἐπειδή</reg><orig>ⲉⲡⲓⲇⲏ</orig></choice> ⲁⲧⲉ
+<lb n="5" break="no"/><choice><reg xml:lang="grc">χρεία</reg><orig>ⲭⲣⲓⲁ</orig></choice> ϣⲱⲡⲉ ⲁⲓϥⲓ<gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/>ϩⲉⲛⲥⲟⲃⲧⲉ ⲙⲡ<app type="alternative"><lem>ϩⲟ<gap reason="lost" extent="unknown" unit="character"/></lem><rdg><choice><reg xml:lang="grc">ἅγιος</reg><orig>ϩⲁ<supplied reason="lost">ⲅⲓⲟⲥ</supplied></orig></choice> <gap reason="lost" extent="unknown" unit="character"/><certainty match=".." locus="value"/></rdg></app>
+<lb n="7"/>ⲓⲱⲁⲛⲛⲏ ⲁⲣ<unclear>ⲓ</unclear><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/>ϯ ϩⲁⲡ <gap reason="lost" extent="unknown" unit="character"/>
+</ab></div>
+<div n="v" type="textpart" xml:id="_v"><head>v</head><ab>
+<lb n="9"/><gap reason="lost" extent="unknown" unit="character"/>ⲛⲉⲛⲧϥ
+<lb n="10"/><gap reason="lost" extent="unknown" unit="character"/>ⲡⲉϥⲙⲁ ⲛⲁⲧ
+<lb n="11" break="no"/>ⲗⲁⲁⲩ ⲛϣⲁϫⲉ
+<lb n="12"/>ⲉⲡⲉⲧⲛⲱⲣϫ <choice><reg xml:lang="grc">οὖν</reg><orig>ⲟⲩⲛ</orig></choice>
+<lb n="13"/>ⲛⲡⲉⲓⲱⲣϫ
+<lb n="14"/><gap reason="lost" extent="unknown" unit="character"/> ϯ<choice><reg xml:lang="grc">στοιχεῖν</reg><orig>ⲥⲧⲟⲓⲭ</orig></choice>
+</ab></div></div>
+      </body>
    </text>
 </TEI>
