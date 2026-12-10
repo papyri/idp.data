@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -26,17 +26,44 @@
       <profileDesc>
          <langUsage>
             <language ident="en">English</language>
+            <language ident="cop">Coptic</language>
             <language ident="grc">Greek</language>
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-08T09:00:41+00:00"
+                 who="http://papyri.info/editor/users/thomaslaver">Finalized - Ready. Implemented Vanderheyden's comment slightly differently with regards to spacing.</change>
+         <change when="2026-12-03T15:38:26+00:00"
+                 who="http://papyri.info/editor/users/L.%20Vanderheyden">Vote - AcceptText - lin1=&gt; *rho-cross* (change gtype);  ⲓ(¨)ⲁⲕⲱⲃ; lin4=&gt; 4. &lt;:ⲡϣⲉ ⲛ|reg|ⲡϣⲛ:&gt; ⲓ(¨)ⲱϩⲁⲛⲛⲏⲥ (add supralinear stroke, reg for crasis and only one space before iota?); lin6=&gt; ⲛ&lt;:ⲇ̣ⲓ̣[.?]|alt|&lt;:διπλᾶ=grc|reg|ⲇ̣ⲓ̣[ⲡⲗⲁ]:&gt; [.?]:&gt; (add supralinear stroke); lin7=&gt; &lt;:ⲡϫⲱⲗⲉ .1= PN L. Vanderheyden (photograph)|ed|ⲡϫⲱⲗⲉ:&gt;[.?]; lin8=&gt; 8. &lt;:[.?].3[.?]= PN L. Vanderheyden (photograph)|ed|vestig :&gt; ; the rest of the text is good to me!</change>
+         <change when="2026-12-03T10:18:56+00:00"
+                 who="http://papyri.info/editor/users/Frederic%20Krueger">Vote - AcceptText - Ready</change>
+         <change when="2026-10-15T13:08:28+00:00"
+                 who="http://papyri.info/editor/users/thomaslaver">Submit - New text</change>
          <change when="2026-07-14T13:30:11.075461-04:00" who="http://papyri.info/about">Generated from HGV source.</change>
       </revisionDesc>
    </teiHeader>
    <text>
-      <body><head><ref n="102158" target="https://papyri.info/editions/o.crum/156"><title>O.Crum 156</title><date>1902</date></ref></head><div xml:lang="grc" type="edition" xml:space="preserve">
-              <note xml:lang="en">This text has not been added to papyri.info yet.</note>
-              <ab/>
-            </div></body>
+      <body>
+         <head>
+            <ref n="102158" target="https://papyri.info/editions/o.crum/156">
+               <title>O.Crum 156</title>
+               <date>1902</date>
+            </ref>
+         </head>
+         <div type="commentary" subtype="frontmatter" xml:space="preserve"><p>Where diacritical signs or supralinear strokes above letters are present on the original, these were not recorded in Crum's edition. Since Crum in his later editions did indicate these marks, we have chosen to add them tacitly where access to an image has made this possible.
+Note that the presentation of the edition of O.Crum here represents a synthesis of Crum's original handwritten edition with his own corrections that he later supplied in the notes to his translations.</p></div>
+         <div xml:lang="cop" type="edition" xml:space="preserve">
+<ab>
+<lb n="1"/><g type="rho-cross"/> ⲁⲛⲟⲕ <hi rend="diaeresis">ⲓ</hi>ⲁⲕⲱⲃ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2"/>ⲡϣⲏⲣⲉ <hi rend="supraline">ⲙ</hi>ⲫⲟⲓⲃ<supplied reason="lost">ⲁⲙⲙⲟⲛ</supplied> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/>ⲡⲣ<hi rend="supraline">ⲙ</hi>ⲟⲩⲁ<hi rend="diaeresis">ⲓ</hi> <hi rend="supraline">ⲛ</hi>ⲧⲁϫⲉⲙⲏ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="4"/><choice><reg>ⲡϣⲉ <hi rend="supraline">ⲛ</hi></reg><orig>ⲡϣⲛ </orig></choice><hi rend="diaeresis">ⲓ</hi>ⲱϩⲁⲛⲛⲏⲥ <gap reason="illegible" quantity="1" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="5" break="no"/><choice><reg xml:lang="grc">χρεωστεῖν</reg><orig>ⲭⲣⲉⲱⲥⲧⲉ<hi rend="diaeresis">ⲓ</hi></orig></choice> ⲛⲁⲕ ϩ<gap reason="lost" extent="unknown" unit="character"/>
+<lb n="6"/>ⲧⲉ <hi rend="supraline">ⲛ</hi><num value="20">ϫⲟⲩⲱⲧⲉ</num> <hi rend="supraline">ⲛ</hi><app type="alternative"><lem><unclear>ⲇⲓ</unclear><gap reason="lost" extent="unknown" unit="character"/></lem><rdg><choice><reg xml:lang="grc">διπλᾶ</reg><orig><unclear>ⲇⲓ</unclear><supplied reason="lost">ⲡⲗⲁ</supplied></orig></choice> <gap reason="lost" extent="unknown" unit="character"/></rdg></app>
+<lb n="7"/>ⲛⲁⲕ ϩ<hi rend="supraline">ⲙ</hi> ⲡϫⲱⲗⲉ <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="8"/><app type="editorial"><lem resp=" PN L. Vanderheyden (photograph)"><gap reason="lost" extent="unknown" unit="character"/><gap reason="illegible" quantity="3" unit="character"/></lem><rdg><gap reason="illegible" extent="unknown" unit="character"><desc>vestiges</desc></gap></rdg></app> <gap reason="lost" extent="unknown" unit="character"/>
+</ab>
+            </div>
+      </body>
    </text>
 </TEI>
