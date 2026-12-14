@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://papyri.info/schemas/papyri.info.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/8.16/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -27,16 +27,46 @@
          <langUsage>
             <language ident="en">English</language>
             <language ident="grc">Greek</language>
+            <language ident="cop">Coptic</language>
          </langUsage>
+         <handNotes>
+            <handNote xml:id="m2"/>
+            <handNote xml:id="m3"/>
+         </handNotes>
       </profileDesc>
       <revisionDesc>
          <change when="2026-07-14T13:30:03.769151-04:00" who="http://papyri.info/about">Generated from HGV source.</change>
       </revisionDesc>
    </teiHeader>
    <text>
-      <body><head><ref n="1279898" target="https://papyri.info/editions/p.hoogendijk/56"><title>P.Hoogendijk 56</title><date>2021</date></ref></head><div xml:lang="grc" type="edition" xml:space="preserve">
-              <note xml:lang="en">This text has not been added to papyri.info yet.</note>
-              <ab/>
-            </div></body>
+      <body>
+         <head>
+            <ref n="1279898" target="https://papyri.info/editions/p.hoogendijk/56">
+               <title>P.Hoogendijk 56</title>
+               <date>2021</date>
+            </ref>
+         </head>
+         <div xml:lang="grc" type="edition" xml:space="preserve">
+<div n="r" type="textpart"><ab>
+<lb n="1"/><gap reason="lost" extent="unknown" unit="line"/>
+<lb n="1"/><expan>Μ<supplied reason="lost">ε<ex>σορὴ</ex></supplied></expan> <num value="21">κα</num> <expan>οἴ<ex>νου</ex></expan> <expan>κά<ex>δοι</ex></expan> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2"/><foreign xml:lang="cop"><hi rend="diaeresis">ⲓ</hi>ⲁⲕⲱⲃ <choice><reg xml:lang="grc">διάκονος</reg><orig><expan>ⲇⲓⲁⲕⲟ<ex>ⲛⲟⲥ</ex></expan></orig></choice></foreign> <num value="8">η</num>
+<lb n="3"/><expan>Με<ex>σορὴ</ex></expan> <num value="21">κα</num>
+<lb n="4"/><foreign xml:lang="cop">ⲁⲛⲇⲣⲉⲁⲥ ⲡⲉϭⲱϣ</foreign> <num value="2">β</num>
+<lb n="5"/><foreign xml:lang="cop">ⲁⲡⲟⲗⲗⲱ ⲡⲁ ⲡⲣⲟ</foreign> <num value="6">ϛ</num>
+</ab></div>
+<div n="v" type="textpart"><ab>
+<lb n="1"/><gap reason="lost" extent="unknown" unit="line"/>
+<lb n="1"/><handShift new="m2"/><gap reason="lost" quantity="7" unit="character" precision="low"/><gap reason="illegible" quantity="2" unit="character"/><gap reason="lost" extent="unknown" unit="character"/>
+<lb n="2"/><gap reason="lost" extent="unknown" unit="character"/> <expan>ὀν<ex>όματα</ex></expan> <num value="22">κβ</num> <gap reason="lost" extent="unknown" unit="character"/>
+<lb n="3"/><supplied reason="lost"><expan>Με<ex>σορὴ</ex></expan></supplied> <num value="21">κ<add place="above">α</add></num> <foreign xml:lang="cop">ⲁⲛⲇⲣⲉⲁⲥ ⲡⲉϭⲱϣ</foreign> <expan>κάδ<ex>οι</ex></expan> <num value="2">β</num>
+<lb n="4"/><foreign xml:lang="cop"><supplied reason="lost">ⲁⲡ</supplied><unclear>ⲟ</unclear>ⲗⲗⲱ ⲡⲁ ⲡⲣⲟ</foreign> <num value="6">ϛ</num>
+<lb n="5"/><foreign xml:lang="cop"><supplied reason="lost">ⲁⲡⲁⲕ</supplied>ⲟⲩⲙ</foreign> <num value="9">θ</num>
+<lb n="6"/><handShift new="m3" cert="low"/><expan>Με<ex>σορὴ</ex></expan> <num value="21">κα</num> <foreign xml:lang="cop">ⲛⲟϭ ⲕⲁ<unclear>ⲇ</unclear>ⲟⲩⲥ <num value="30">ⲗ</num> <num value="20"><del rend="erasure">ⲕ</del></num></foreign> <expan><ex>καὶ</ex></expan> <expan>κάδ<ex>οι</ex></expan> <num value="26">κϛ</num>
+<lb n="7"/><foreign xml:lang="cop">ⲛⲉⲥⲛⲏⲩ ϩⲏⲕⲉ</foreign> <num value="44">μδ</num>
+<lb n="8"/><gap reason="illegible" extent="unknown" unit="character"/> <expan>οἴ<ex>νου</ex></expan> <surplus>οι</surplus> <expan>κάδ<ex>οι</ex></expan> <num value="26">κϛ</num>
+<lb n="9"/><expan>μ<ex>ε</ex>γ<ex>άλα</ex></expan> <num value="26">κϛ</num>
+</ab></div> </div>
+      </body>
    </text>
 </TEI>
