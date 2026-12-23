@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://epidoc.stoa.org/schema/8.13/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hgv5297">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Petition to the Strategus from an Embalmer</title>
@@ -32,24 +32,9 @@
                <history>
                   <origin>
                      <origPlace>Arsinoites, Ägypten</origPlace>
-                     <origDate n="1" xml:id="dateAlternativeX" notAfter="-0083-11-30">
-                        <certainty locus="value" match="../year-from-date(@notBefore)"/>
-                        <offset n="1" type="before">vor</offset>
-                30. Nov. 83 v.Chr. (Jahr unsicher)
-              </origDate>
-                     <origDate n="2"
-                               xml:id="dateAlternativeY"
-                               notAfter="-0136-12-19"
-                               cert="low">
-                        <offset n="1" type="before">vor</offset>
-                19. Dez. 136 v.Chr. (?)
-              </origDate>
-                     <origDate n="3"
-                               xml:id="dateAlternativeZ"
-                               notAfter="-0147-12-16"
-                               cert="low">
-                        <offset n="1" type="before">vor</offset>
-                16. Dez. 147 v.Chr. (?)
+                     <origDate notAfter="-0083-11-30">
+                        <offset type="before">vor</offset>
+                30. Nov. 83 v.Chr.
               </origDate>
                   </origin>
                   <provenance type="located">
@@ -89,6 +74,12 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-23T08:39:17+00:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Finalized - Cleaned alternative dates also in XML. Finalized</change>
+         <change when="2026-12-22T21:59:59+00:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - Fine</change>
+         <change when="2026-11-10T14:57:58+00:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Submit - Based on the bibliography that was already mentioned in the general comment, this papyrus dates 83 BCE. I therefore removed the alternative dates</change>
          <change when="2024-08-27T05:22:53-04:00"
                  who="http://papyri.info/editor/users/james.cowey">Finalized - Ready.</change>
          <change when="2024-08-22T09:00:19-04:00"
@@ -105,39 +96,20 @@
          <change who="HGV" when="2009-07-02">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
       </revisionDesc>
-  </teiHeader>
-  <text>
+   </teiHeader>
+   <text>
       <body>
          <div type="commentary" subtype="general">
-            <p>Zur Datierung vgl. Mooren, Aulic Titulature, S. 103 und BL VI, S. 123, as well as S. Coussement, BASP 49 (2012) 259-275. Alternativdatierungen: vor 16. Dez. 147 v. Chr. und vor 19. Dez. 136 v. Chr. Zum Handwechsel, vgl. L. Ferretti, in Pylon 5 (2024) 9 §31.</p>
+            <p>Zur Datierung vgl. Mooren, Aulic Titulature, S. 103 und BL VI, S. 123, as well as S. Coussement, BASP 49 (2012) 259-275. Zum Handwechsel, vgl. L. Ferretti, in Pylon 5 (2024) 9 §31.</p>
          </div>
          <div type="commentary" subtype="mentionedDates">
             <head>Erwähnte Daten</head>
-            <note type="original" subtype="X">Z. 22: 30. Nov. 83 v. Chr.</note>
-            <note type="original" subtype="Y">Z. 22: 19. Dez. 136 v. Chr.</note>
-            <note type="original" subtype="Z">Z. 22: 16. Dez. 147 v. Chr.</note>
+            <note type="original">Z. 22: 30. Nov. 83 v. Chr.</note>
             <note type="source">MentionedDates.fp7</note>
             <list>
                <item n="1">
                   <ref>Z. 22</ref>
-                  <date type="mentioned" when="-0147-12-16">
-              16. Dez. 147 v.Chr.
-              <certainty locus="value" given="#dateAlternativeZ" degree="1"/>
-                  </date>
-               </item>
-               <item n="2">
-                  <ref>Z. 22</ref>
-                  <date type="mentioned" when="-0136-12-19">
-              19. Dez. 136 v.Chr.
-              <certainty locus="value" given="#dateAlternativeY" degree="1"/>
-                  </date>
-               </item>
-               <item n="3">
-                  <ref>Z. 22</ref>
-                  <date type="mentioned" when="-0083-11-30">
-              30. Nov. 83 v.Chr.
-              <certainty locus="value" given="#dateAlternativeX" degree="1"/>
-                  </date>
+                  <date type="mentioned" when="-0083-11-30">30. Nov. 83 v.Chr.</date>
                </item>
             </list>
          </div>
@@ -171,20 +143,20 @@
                <bibl type="BL-online">
                   <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/5297"/>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="1">
                   <biblScope type="volume">III</biblScope>
                   <biblScope type="pages">162</biblScope>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="2">
                   <biblScope type="volume">IV</biblScope>
                   <biblScope type="pages">73</biblScope>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="3">
                   <biblScope type="volume">VI</biblScope>
                   <biblScope type="pages">123</biblScope>
                </bibl>
             </listBibl>
          </div>
       </body>
-  </text>
+   </text>
 </TEI>
