@@ -4,21 +4,22 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Hypomnéma à un fonctionnaire</title>
+            <title>Petition to Kydias from an ἔπεργος concerning a deposit of wheat</title>
          </titleStmt>
          <publicationStmt>
             <idno type="filename">3972</idno>
             <idno type="TM">3972</idno>
-            <idno type="ddb-perseus-style">0205;8;781</idno>
-            <idno type="ddb-filename">p.stras.8.781</idno>
-            <idno type="ddb-hybrid">p.stras;8;781</idno>
+            <idno type="ddb-filename">zpe.232.209_2</idno>
+            <idno type="ddb-hybrid">zpe;232;209_2</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
                <msIdentifier>
                   <placeName>
-                     <settlement>unbekannt</settlement>
+                     <settlement>Strasbourg</settlement>
                   </placeName>
+                  <collection>Bibliothèque Nationale</collection>
+                  <idno type="invNo">P. gr. 2586</idno>
                </msIdentifier>
                <physDesc>
                   <objectDesc>
@@ -31,24 +32,39 @@
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>Herakleopolites</origPlace>
-                     <origDate notBefore="-0200" notAfter="-0101" precision="low">II v.Chr.</origDate>
+                     <origPlace>Herakleopolites, Ägypten</origPlace>
+                     <origDate n="1"
+                               xml:id="dateAlternativeX"
+                               when="-0165-03"
+                               precision="medium">ca. März 165 v.Chr.</origDate>
+                     <origDate n="2"
+                               xml:id="dateAlternativeY"
+                               when="-0164-03"
+                               precision="medium">ca. März 164 v.Chr.</origDate>
                   </origin>
                   <provenance type="located">
                      <p>
-                        <placeName type="ancient"
+                        <placeName n="1"
+                                   type="ancient"
                                    subtype="nome"
                                    ref="https://www.trismegistos.org/place/2713 https://pleiades.stoa.org/places/736921">Herakleopolites</placeName>
-                        <placeName type="ancient" subtype="region">Ägypten</placeName>
+                        <placeName n="2" type="ancient" subtype="region">Ägypten</placeName>
                      </p>
                   </provenance>
                </history>
             </msDesc>
+            <listBibl>
+               <bibl type="SB">
+                  <ptr target="papyri.info/biblio/103226"/>
+                  <biblScope type="pp">209</biblScope>
+               </bibl>
+            </listBibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>This file encoded to comply with EpiDoc Guidelines and Schema version 8
-                <ref>http://www.stoa.org/epidoc/gl/5/</ref>
+         <p>
+        This file encoded to comply with EpiDoc Guidelines and Schema version 8
+        <ref>http://www.stoa.org/epidoc/gl/5/</ref>
          </p>
       </encodingDesc>
       <profileDesc>
@@ -63,13 +79,21 @@
          </langUsage>
          <textClass>
             <keywords scheme="hgv">
-               <term>Eingabe</term>
-               <term>Weizen (?)</term>
-               <term>Betrag (?)</term>
+               <term n="1">Eingabe</term>
+               <term n="2">Weizen</term>
+               <term n="3">Betrag</term>
             </keywords>
          </textClass>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-23T08:53:04+00:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Finalized - Cleaned idnos. Added Nr. Finalized</change>
+         <change when="2026-12-22T21:44:18+00:00"
+                 who="http://papyri.info/editor/users/james.cowey">Vote - HGVAccept - This looks good.</change>
+         <change when="2026-11-24T15:18:37+00:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Submit - Updated text and meta to follow the reedition in ZPE 232 (2024) S. 209. Please verify that all idnos update correctly</change>
+         <change when="2026-11-24T15:02:39+00:00"
+                 who="http://papyri.info/editor/users/LaviniaFerretti">Commit - Updated the meta to account for a reedition. Please add the biblio link to the SB field when it will be available. Verify the correct update of the idnos after finalization to ensure proper vizualisation in the system</change>
          <change who="HGV" when="1991-06-27">Record created</change>
          <change who="HGV" when="2011-04-19">Record last modified</change>
          <change when="2011-04-20" who="IDP">Crosswalked to EpiDoc XML</change>
@@ -77,20 +101,22 @@
    </teiHeader>
    <text>
       <body>
-         <div type="commentary" subtype="general">
-            <p>Zu Z. 2-3 vgl. ZPE 142, 2003, S. 215f.</p>
-         </div>
          <div type="bibliography" subtype="principalEdition">
             <listBibl>
                <bibl type="publication" subtype="principal">
-                  <title level="s" type="abbreviated">P.Strasb.</title>
-                  <biblScope type="volume">8</biblScope>
-                  <biblScope type="numbers">781</biblScope>
+                  <title level="s" type="abbreviated">ZPE</title>
+                  <biblScope n="1" type="volume">232</biblScope>
+                  <biblScope n="2" type="fascicle">(2024)</biblScope>
+                  <biblScope n="3" type="pages">S. 209</biblScope>
+                  <biblScope n="4" type="number">Nr. 2</biblScope>
                </bibl>
             </listBibl>
          </div>
          <div type="bibliography" subtype="illustrations">
-            <p>keine</p>
+            <p>
+          keine
+          <bibl type="illustration">ZPE 232, 2024, S. 213</bibl>
+            </p>
          </div>
          <div type="bibliography" subtype="corrections">
             <head>BL-Einträge nach BL-Konkordanz</head>
@@ -98,18 +124,23 @@
                <bibl type="BL-online">
                   <ptr target="https://beehive.zaw.uni-heidelberg.de/hgv/3972"/>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="1">
                   <biblScope type="volume">VIII</biblScope>
                   <biblScope type="pages">432</biblScope>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="2">
                   <biblScope type="volume">IX</biblScope>
                   <biblScope type="pages">330</biblScope>
                </bibl>
-               <bibl type="BL">
+               <bibl type="BL" n="3">
                   <biblScope type="volume">XIII</biblScope>
                   <biblScope type="pages">242</biblScope>
                </bibl>
+            </listBibl>
+         </div>
+         <div type="bibliography" subtype="otherPublications">
+            <listBibl>
+               <bibl type="publication" subtype="other">P.Strasb. 8 781</bibl>
             </listBibl>
          </div>
       </body>
